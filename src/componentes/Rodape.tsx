@@ -37,7 +37,7 @@ export function Rodape() {
         </div>
       </div>
       <p className="rodape__direitos">
-        © {new Date().getFullYear()} Júlia Reis. Feito com React.
+        © {new Date().getFullYear()} Júlia Reis
       </p>
     </footer>
   );

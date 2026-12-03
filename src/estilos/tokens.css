@@ -1,0 +1,71 @@
+/* Tokens do portfólio. Cor, espaço, tipo e movimento só daqui.
+   Fora daqui, só três lugares repetem valores (não leem variável CSS): o theme-color do index.html,
+   o public/favicon.svg e os tempos do Motion em src/estilos/movimento.ts. Mudou aqui, mude lá. */
+:root {
+  /* cor */
+  --fundo: #fbfafc;
+  --fundo-alt: #f3eff7;
+  --tinta: #1d1626;
+  --tinta-suave: #574f63;
+  --tinta-apoio: #6f6779;
+  --linha: #e5dfeb;
+  --linha-campo: color-mix(in srgb, var(--tinta) 55%, var(--fundo)); /* borda de campo, 3,9:1 sobre --fundo */
+  --marca: #cb6ce6; /* o lilás do currículo dela */
+  --marca-forte: #8a3cb2; /* versão legível em texto sobre fundo claro (6,0:1) */
+  --marca-suave: color-mix(in srgb, var(--marca) 16%, transparent);
+  --sobre-escuro: #ffffff;
+  --sobre-escuro-suave: color-mix(in srgb, var(--sobre-escuro) 72%, transparent);
+  --linha-escura: color-mix(in srgb, var(--sobre-escuro) 16%, transparent);
+  --disponivel: #2f9e6a;
+  --erro: #b03a2e;
+
+  /* espaço (base 4) */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-6: 24px;
+  --e-8: 32px;
+  --e-12: 48px;
+  --e-16: 64px;
+  --e-24: 96px;
+  --e-32: 128px;
+  --margem: clamp(16px, 5vw, 64px);
+  --largura: 1200px;
+  --secao: clamp(64px, 10vw, 128px);
+
+  /* tipo */
+  --fonte: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-12: 12px;
+  --t-14: 14px;
+  --t-16: 16px;
+  --t-18: 18px;
+  --t-22: 22px;
+  --t-28: clamp(22px, 2.4vw, 28px);
+  --t-40: clamp(28px, 4vw, 40px);
+  --t-56: clamp(36px, 6vw, 56px);
+  --t-gigante: clamp(56px, 11vw, 136px);
+  --peso-normal: 500;
+  --peso-medio: 700;
+  --peso-forte: 800;
+
+  /* forma */
+  --raio: 12px;
+  --raio-pilula: 999px;
+  --alvo: 44px;
+  --altura-cabecalho: 72px;
+
+  /* movimento */
+  --dur-rapida: 150ms; /* hover, cor, fechar */
+  --dur-base: 250ms; /* abrir, trocar de aba e de página */
+  --curva-saida: cubic-bezier(0.22, 1, 0.36, 1);
+  --dist-base: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-rapida: 1ms;
+    --dur-base: 1ms;
+    --dist-base: 0px;
+  }
+}

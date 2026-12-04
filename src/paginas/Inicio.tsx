@@ -15,7 +15,7 @@ import { experiencias, formacao } from "../dados/trajetoria";
 export function Inicio() {
   const [grupo, setGrupo] = useState(stack[0].id);
   const grupoAtivo = stack.find((g) => g.id === grupo) ?? stack[0];
-  const destaques = projetos.filter((p) => p.categoria === "profissional");
+  const destaques = projetos.filter((p) => p.destaque);
   const estagio = experiencias.find((e) => e.tecnologia);
   const copiarEmail = usarCopiarEmail();
 

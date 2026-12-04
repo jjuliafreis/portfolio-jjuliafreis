@@ -18,6 +18,8 @@ export type Projeto = {
   demo?: string;
   site?: string;
   privado?: boolean;
+  /** Aparece nos destaques da página inicial (a grade tem 2 colunas). */
+  destaque?: boolean;
 };
 
 export const categorias: { id: Categoria | "todos"; nome: string; singular: string }[] = [
@@ -50,6 +52,8 @@ export const projetos: Projeto[] = [
     categoria: "profissional",
     ano: 2026,
     tecnologias: ["React Native", "Expo", "Node.js", "MySQL"],
+    imagem: "/img/projetos/kura.jpg",
+    destaque: true,
     privado: true,
   },
   {
@@ -71,7 +75,23 @@ export const projetos: Projeto[] = [
     papel: "Desenvolvimento em PHP",
     categoria: "profissional",
     tecnologias: ["PHP", "MySQL", "phpMyAdmin"],
+    imagem: "/img/projetos/unites.jpg",
+    destaque: true,
     site: "https://unites.com.br",
+  },
+  {
+    slug: "indice-digital",
+    nome: "Landing page da Índice Digital",
+    resumo: "Site institucional da Índice Digital, empresa de sistemas, automação e sustentabilidade.",
+    descricao: [
+      "A landing page apresenta a Índice Digital: serviços de desenvolvimento de sistemas, automação de processos e análise de dados, números da empresa, depoimentos de clientes e o caminho para falar com a equipe.",
+      "Atuei no desenvolvimento do site durante o estágio na Índice Digital.",
+    ],
+    papel: "Desenvolvimento front-end",
+    categoria: "profissional",
+    ano: 2026,
+    tecnologias: ["Next.js", "React"],
+    site: "https://indicedgt.com.br/inicio",
   },
   {
     slug: "intuitive-care",

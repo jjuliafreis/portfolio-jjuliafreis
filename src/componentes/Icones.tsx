@@ -18,6 +18,7 @@ import {
   SiInstagram,
   SiJavascript,
   SiMysql,
+  SiNextdotjs,
   SiNodedotjs,
   SiOpenjdk,
   SiPhp,
@@ -35,6 +36,7 @@ import type { Rede } from "../dados/perfil";
 // Ícone de cada tecnologia, pelo nome usado nos dados. Nome sem ícone cai num genérico, nunca some.
 const porTecnologia: Record<string, IconType> = {
   React: SiReact,
+  "Next.js": SiNextdotjs,
   "React Native": SiReact,
   Angular: SiAngular,
   TypeScript: SiTypescript,

@@ -564,6 +564,9 @@
 
 .projeto__imagem img {
   width: 100%;
+  /* print de celular (retrato) não pode ocupar várias telas: cabe na altura e centra no fundo */
+  max-height: min(80vh, 760px);
+  object-fit: contain;
 }
 
 .projeto__texto {

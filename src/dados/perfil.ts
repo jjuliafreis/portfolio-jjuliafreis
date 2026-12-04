@@ -20,7 +20,7 @@ export type Rede = {
 };
 
 export const redes: Rede[] = [
-  { nome: "LinkedIn", rotulo: "in/jjuliafreis", url: "https://www.linkedin.com/in/jjuliafreis", icone: "linkedin" },
+  { nome: "LinkedIn", rotulo: "in/júlia-reis", url: "https://www.linkedin.com/in/j%C3%BAlia-reis-aab9732ba/", icone: "linkedin" },
   { nome: "GitHub", rotulo: "jjuliafreis", url: "https://github.com/jjuliafreis", icone: "github" },
   { nome: "Instagram", rotulo: "@juliafreis1", url: "https://www.instagram.com/juliafreis1", icone: "instagram" },
   { nome: "Discord", rotulo: "Perfil no Discord", url: "https://discord.com/users/939564007424131104", icone: "discord" },

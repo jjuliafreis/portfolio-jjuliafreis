@@ -64,7 +64,7 @@ export const projetos: Projeto[] = [
     resumo: "Plataforma de gestão para empresas com equipes externas.",
     descricao: [
       "A Unites reúne num só sistema a rotina de empresas que têm gente em campo: ponto, visitas, contratação, financeiro e documentos.",
-      "Atuei no desenvolvimento em PHP do sistema, com banco MySQL administrado pelo phpMyAdmin.",
+      "Atuei no desenvolvimento em PHP do sistema, com banco MySQL administrado pelo phpMyAdmin, e também desenvolvi a landing page da Unites.",
     ],
     destaques: [
       "Ponto digital e gestão de visitas",
@@ -73,8 +73,9 @@ export const projetos: Projeto[] = [
       "Documentos com assinatura digital",
       "Kanban de processos e relatórios",
       "Integrações com Google Maps, SMTP e chat com suporte de IA",
+      "Landing page institucional da Unites",
     ],
-    papel: "Desenvolvimento em PHP",
+    papel: "Desenvolvimento da plataforma em PHP e da landing page",
     categoria: "profissional",
     tecnologias: ["PHP", "MySQL", "phpMyAdmin"],
     imagem: "/img/projetos/unites.jpg",

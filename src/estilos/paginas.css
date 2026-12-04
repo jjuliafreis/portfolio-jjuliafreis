@@ -569,6 +569,17 @@
   object-fit: contain;
 }
 
+.projeto__imagem--extra {
+  margin-top: var(--e-8);
+}
+
+.projeto__imagem figcaption {
+  padding: var(--e-3) var(--e-4);
+  font-size: var(--t-14);
+  color: var(--tinta-suave);
+  background: var(--fundo);
+}
+
 .projeto__texto {
   max-width: 68ch;
   margin-top: var(--e-12);

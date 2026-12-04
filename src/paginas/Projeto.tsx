@@ -87,6 +87,13 @@ export function Projeto() {
           </figure>
         )}
 
+        {projeto.outrasImagens?.map((img) => (
+          <figure key={img.src} className="projeto__imagem projeto__imagem--extra">
+            <img src={img.src} alt={img.legenda} loading="lazy" decoding="async" />
+            <figcaption>{img.legenda}</figcaption>
+          </figure>
+        ))}
+
         <div className="projeto__texto">
           {projeto.descricao.map((p) => (
             <p key={p.slice(0, 24)}>{p}</p>

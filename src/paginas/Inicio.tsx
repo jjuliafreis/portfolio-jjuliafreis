@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Copy, MapPin } from "lucide-react";
+import { Copy, FileText, LayoutGrid, MapPin } from "lucide-react";
 import { Pagina } from "../componentes/Pagina";
 import { BotaoLink } from "../componentes/Botao";
 import { Abas, idDaAba, idDoPainel } from "../componentes/Abas";
@@ -36,9 +36,13 @@ export function Inicio() {
           <p className="hero__cargo">{perfil.cargo}</p>
           <p className="hero__resumo">{perfil.resumo}</p>
           <div className="hero__acoes">
-            <BotaoLink para="/projetos">Ver projetos</BotaoLink>
-            <BotaoLink para="/contato" variante="secundario">
-              Entrar em contato
+            <BotaoLink para="/projetos">
+              <LayoutGrid size={16} aria-hidden="true" />
+              Ver projetos
+            </BotaoLink>
+            <BotaoLink para={perfil.curriculo} variante="secundario">
+              <FileText size={16} aria-hidden="true" />
+              Ver currículo
             </BotaoLink>
           </div>
           <div className="hero__rodape">
@@ -53,6 +57,9 @@ export function Inicio() {
                 </a>
               ))}
             </span>
+            <Link to="/contato" className="link-seta">
+              Entre em contato
+            </Link>
           </div>
         </div>
         <div className="hero__foto">

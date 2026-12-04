@@ -14,6 +14,8 @@ export type Projeto = {
   ano?: number;
   tecnologias: string[];
   imagem?: string;
+  /** Imagens a mais, mostradas na página do projeto abaixo da principal. */
+  outrasImagens?: { src: string; legenda: string }[];
   repositorio?: string;
   demo?: string;
   site?: string;
@@ -76,6 +78,7 @@ export const projetos: Projeto[] = [
     categoria: "profissional",
     tecnologias: ["PHP", "MySQL", "phpMyAdmin"],
     imagem: "/img/projetos/unites.jpg",
+    outrasImagens: [{ src: "/img/projetos/unites-landing.jpg", legenda: "Landing page da Unites" }],
     destaque: true,
     site: "https://unites.com.br",
   },
@@ -91,6 +94,7 @@ export const projetos: Projeto[] = [
     categoria: "profissional",
     ano: 2026,
     tecnologias: ["Next.js", "React"],
+    imagem: "/img/projetos/indice-digital.jpg",
     site: "https://indicedgt.com.br/inicio",
   },
   {

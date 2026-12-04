@@ -1,3 +1,4 @@
+import { FileText, Mail } from "lucide-react";
 import { Pagina } from "../componentes/Pagina";
 import { BotaoLink } from "../componentes/Botao";
 import { IconeTecnologia } from "../componentes/Icones";
@@ -14,8 +15,12 @@ export function Sobre() {
             <p key={p.slice(0, 24)}>{p}</p>
           ))}
           <div className="hero__acoes">
-            <BotaoLink para={perfil.curriculo}>Ver currículo</BotaoLink>
+            <BotaoLink para={perfil.curriculo}>
+              <FileText size={16} aria-hidden="true" />
+              Ver currículo
+            </BotaoLink>
             <BotaoLink para="/contato" variante="secundario">
+              <Mail size={16} aria-hidden="true" />
               Entrar em contato
             </BotaoLink>
           </div>
